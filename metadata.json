@@ -1,0 +1,9 @@
+{
+  "name": "JK ZIG - Lead Management",
+  "description": "A modern, AI-powered call follow-up and lead management system designed for high-performance sales teams.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
